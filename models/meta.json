@@ -1,0 +1,194 @@
+[
+  {
+    "id": 0,
+    "page": 1,
+    "chapter": "Chapter 1: System Overview",
+    "text": "Chapter 1: System Overview The AeroMax X9 Pro is an industrial-grade UAV engineered for high-precision missions including structural inspection, large-area mapping, search-and-rescue support, and tactical aerial surveillance. The aircraft is powered by a HexaCore Flight Navigation Engine integrating IMU, LiDAR, HyperVision optical flow sensors, dual GNSS modules, and a distributed sensor fusion network enabling centimeter-level stability. The AeroMax X9 Pro is an industrial-grade UAV engineered for high-precision missions including structural inspection, large-area mapping, search-and-rescue support, and tactical aerial surveillance. The aircraft is powered by a HexaCore Flight Navigation Engine integrating IMU, LiDAR, HyperVision optical flow sensors, dual GNSS modules, and a distributed sensor fusion network enabling centimeter-level stability."
+  },
+  {
+    "id": 1,
+    "page": 2,
+    "chapter": "Chapter 1: System Overview",
+    "text": "The AeroMax X9 Pro is an industrial-grade UAV engineered for high-precision missions including structural inspection, large-area mapping, search-and-rescue support, and tactical aerial surveillance. The aircraft is powered by a HexaCore Flight Navigation Engine integrating IMU, LiDAR, HyperVision optical flow sensors, dual GNSS modules, and a distributed sensor fusion network enabling centimeter-level stability. The AeroMax X9 Pro is an industrial-grade UAV engineered for high-precision missions including structural inspection, large-area mapping, search-and-rescue support, and tactical aerial surveillance. The aircraft is powered by a HexaCore Flight Navigation Engine integrating IMU, LiDAR, HyperVision optical flow sensors, dual GNSS modules, and a distributed sensor fusion network enabling centimeter-level stability."
+  },
+  {
+    "id": 2,
+    "page": 3,
+    "chapter": "Chapter 1: System Overview",
+    "text": "The AeroMax X9 Pro is an industrial-grade UAV engineered for high-precision missions including structural inspection, large-area mapping, search-and-rescue support, and tactical aerial surveillance. The aircraft is powered by a HexaCore Flight Navigation Engine integrating IMU, LiDAR, HyperVision optical flow sensors, dual GNSS modules, and a distributed sensor fusion network enabling centimeter-level stability. The AeroMax X9 Pro is an industrial-grade UAV engineered for high-precision missions including structural inspection, large-area mapping, search-and-rescue support, and tactical aerial surveillance. The aircraft is powered by a HexaCore Flight Navigation Engine integrating IMU, LiDAR, HyperVision optical flow sensors, dual GNSS modules, and a distributed sensor fusion network enabling centimeter-level stability."
+  },
+  {
+    "id": 3,
+    "page": 4,
+    "chapter": "Chapter 1: System Overview",
+    "text": "The AeroMax X9 Pro is an industrial-grade UAV engineered for high-precision missions including structural inspection, large-area mapping, search-and-rescue support, and tactical aerial surveillance. The aircraft is powered by a HexaCore Flight Navigation Engine integrating IMU, LiDAR, HyperVision optical flow sensors, dual GNSS modules, and a distributed sensor fusion network enabling centimeter-level stability. The AeroMax X9 Pro is an industrial-grade UAV engineered for high-precision missions including structural inspection, large-area mapping, search-and-rescue support, and tactical aerial surveillance. The aircraft is powered by a HexaCore Flight Navigation Engine integrating IMU, LiDAR, HyperVision optical flow sensors, dual GNSS modules, and a distributed sensor fusion network enabling centimeter-level stability."
+  },
+  {
+    "id": 4,
+    "page": 5,
+    "chapter": "Chapter 2: Safety Instructions",
+    "text": "Chapter 2: Safety Instructions Operators must maintain a 6-meter clearance from propellers, perform battery integrity checks, avoid restricted airspace, and ensure environmental limits (wind < 12 m/s, temp \u221210\u00b0C to 45\u00b0C). Eye protection is mandatory during maintenance. DGCA-compliant UAV guidelines must be followed strictly. Operators must maintain a 6-meter clearance from propellers, perform battery integrity checks, avoid restricted airspace, and ensure environmental limits (wind < 12 m/s, temp \u221210\u00b0C to 45\u00b0C). Eye protection is mandatory during maintenance. DGCA-compliant UAV guidelines must be followed strictly."
+  },
+  {
+    "id": 5,
+    "page": 6,
+    "chapter": "Chapter 2: Safety Instructions",
+    "text": "Operators must maintain a 6-meter clearance from propellers, perform battery integrity checks, avoid restricted airspace, and ensure environmental limits (wind < 12 m/s, temp \u221210\u00b0C to 45\u00b0C). Eye protection is mandatory during maintenance. DGCA-compliant UAV guidelines must be followed strictly. Operators must maintain a 6-meter clearance from propellers, perform battery integrity checks, avoid restricted airspace, and ensure environmental limits (wind < 12 m/s, temp \u221210\u00b0C to 45\u00b0C). Eye protection is mandatory during maintenance. DGCA-compliant UAV guidelines must be followed strictly."
+  },
+  {
+    "id": 6,
+    "page": 7,
+    "chapter": "Chapter 2: Safety Instructions",
+    "text": "Operators must maintain a 6-meter clearance from propellers, perform battery integrity checks, avoid restricted airspace, and ensure environmental limits (wind < 12 m/s, temp \u221210\u00b0C to 45\u00b0C). Eye protection is mandatory during maintenance. DGCA-compliant UAV guidelines must be followed strictly. Operators must maintain a 6-meter clearance from propellers, perform battery integrity checks, avoid restricted airspace, and ensure environmental limits (wind < 12 m/s, temp \u221210\u00b0C to 45\u00b0C). Eye protection is mandatory during maintenance. DGCA-compliant UAV guidelines must be followed strictly."
+  },
+  {
+    "id": 7,
+    "page": 8,
+    "chapter": "Chapter 2: Safety Instructions",
+    "text": "Operators must maintain a 6-meter clearance from propellers, perform battery integrity checks, avoid restricted airspace, and ensure environmental limits (wind < 12 m/s, temp \u221210\u00b0C to 45\u00b0C). Eye protection is mandatory during maintenance. DGCA-compliant UAV guidelines must be followed strictly. Operators must maintain a 6-meter clearance from propellers, perform battery integrity checks, avoid restricted airspace, and ensure environmental limits (wind < 12 m/s, temp \u221210\u00b0C to 45\u00b0C). Eye protection is mandatory during maintenance. DGCA-compliant UAV guidelines must be followed strictly."
+  },
+  {
+    "id": 8,
+    "page": 9,
+    "chapter": "Chapter 3: Pre-Flight Setup & Calibration",
+    "text": "Chapter 3: Pre-Flight Setup & Calibration IMU Calibration: 1. Place drone on a level surface. 2. Ensure no magnetic interference. 3. Use AeroMax Assistant \u2192 Sensors \u2192 IMU Calibration. 4. Keep aircraft still. Compass Calibration: 1. Move to open field. 2. Rotate horizontally 360\u00b0. 3. Rotate vertically 360\u00b0. GPS Requirements: \u2022 Minimum 12 satellites \u2022 HDOP < 1.8 IMU Calibration: 1. Place drone on a level surface. 2. Ensure no magnetic interference. 3. Use AeroMax Assistant \u2192 Sensors \u2192 IMU Calibration. 4. Keep aircraft still. Compass Calibration: 1. Move to open field. 2. Rotate horizontally 360\u00b0. 3. Rotate vertically 360\u00b0. GPS Requirements: \u2022 Minimum 12 satellites \u2022 HDOP < 1.8"
+  },
+  {
+    "id": 9,
+    "page": 10,
+    "chapter": "Chapter 3: Pre-Flight Setup & Calibration",
+    "text": "IMU Calibration: 1. Place drone on a level surface. 2. Ensure no magnetic interference. 3. Use AeroMax Assistant \u2192 Sensors \u2192 IMU Calibration. 4. Keep aircraft still. Compass Calibration: 1. Move to open field. 2. Rotate horizontally 360\u00b0. 3. Rotate vertically 360\u00b0. GPS Requirements: \u2022 Minimum 12 satellites \u2022 HDOP < 1.8 IMU Calibration: 1. Place drone on a level surface. 2. Ensure no magnetic interference. 3. Use AeroMax Assistant \u2192 Sensors \u2192 IMU Calibration. 4. Keep aircraft still. Compass Calibration: 1. Move to open field. 2. Rotate horizontally 360\u00b0. 3. Rotate vertically 360\u00b0. GPS Requirements: \u2022 Minimum 12 satellites \u2022 HDOP < 1.8"
+  },
+  {
+    "id": 10,
+    "page": 11,
+    "chapter": "Chapter 3: Pre-Flight Setup & Calibration",
+    "text": "IMU Calibration: 1. Place drone on a level surface. 2. Ensure no magnetic interference. 3. Use AeroMax Assistant \u2192 Sensors \u2192 IMU Calibration. 4. Keep aircraft still. Compass Calibration: 1. Move to open field. 2. Rotate horizontally 360\u00b0. 3. Rotate vertically 360\u00b0. GPS Requirements: \u2022 Minimum 12 satellites \u2022 HDOP < 1.8 IMU Calibration: 1. Place drone on a level surface. 2. Ensure no magnetic interference. 3. Use AeroMax Assistant \u2192 Sensors \u2192 IMU Calibration. 4. Keep aircraft still. Compass Calibration: 1. Move to open field. 2. Rotate horizontally 360\u00b0. 3. Rotate vertically 360\u00b0. GPS Requirements: \u2022 Minimum 12 satellites \u2022 HDOP < 1.8"
+  },
+  {
+    "id": 11,
+    "page": 12,
+    "chapter": "Chapter 3: Pre-Flight Setup & Calibration",
+    "text": "IMU Calibration: 1. Place drone on a level surface. 2. Ensure no magnetic interference. 3. Use AeroMax Assistant \u2192 Sensors \u2192 IMU Calibration. 4. Keep aircraft still. Compass Calibration: 1. Move to open field. 2. Rotate horizontally 360\u00b0. 3. Rotate vertically 360\u00b0. GPS Requirements: \u2022 Minimum 12 satellites \u2022 HDOP < 1.8 IMU Calibration: 1. Place drone on a level surface. 2. Ensure no magnetic interference. 3. Use AeroMax Assistant \u2192 Sensors \u2192 IMU Calibration. 4. Keep aircraft still. Compass Calibration: 1. Move to open field. 2. Rotate horizontally 360\u00b0. 3. Rotate vertically 360\u00b0. GPS Requirements: \u2022 Minimum 12 satellites \u2022 HDOP < 1.8"
+  },
+  {
+    "id": 12,
+    "page": 13,
+    "chapter": "Chapter 4: Flight Modes & Controls",
+    "text": "Chapter 4: Flight Modes & Controls Manual Mode \u2013 Full control. Stability Mode \u2013 Limits roll/pitch. Mapping Mode \u2013 Auto waypoint execution. Follow-Me Mode \u2013 Optical tracking. Obstacle Avoidance \u2013 LiDAR + ultrasonic fusion. Sport Mode \u2013 Increased throttle ceiling. Manual Mode \u2013 Full control. Stability Mode \u2013 Limits roll/pitch. Mapping Mode \u2013 Auto waypoint execution. Follow-Me Mode \u2013 Optical tracking. Obstacle Avoidance \u2013 LiDAR + ultrasonic fusion. Sport Mode \u2013 Increased throttle ceiling."
+  },
+  {
+    "id": 13,
+    "page": 14,
+    "chapter": "Chapter 4: Flight Modes & Controls",
+    "text": "Manual Mode \u2013 Full control. Stability Mode \u2013 Limits roll/pitch. Mapping Mode \u2013 Auto waypoint execution. Follow-Me Mode \u2013 Optical tracking. Obstacle Avoidance \u2013 LiDAR + ultrasonic fusion. Sport Mode \u2013 Increased throttle ceiling. Manual Mode \u2013 Full control. Stability Mode \u2013 Limits roll/pitch. Mapping Mode \u2013 Auto waypoint execution. Follow-Me Mode \u2013 Optical tracking. Obstacle Avoidance \u2013 LiDAR + ultrasonic fusion. Sport Mode \u2013 Increased throttle ceiling."
+  },
+  {
+    "id": 14,
+    "page": 15,
+    "chapter": "Chapter 4: Flight Modes & Controls",
+    "text": "Manual Mode \u2013 Full control. Stability Mode \u2013 Limits roll/pitch. Mapping Mode \u2013 Auto waypoint execution. Follow-Me Mode \u2013 Optical tracking. Obstacle Avoidance \u2013 LiDAR + ultrasonic fusion. Sport Mode \u2013 Increased throttle ceiling. Manual Mode \u2013 Full control. Stability Mode \u2013 Limits roll/pitch. Mapping Mode \u2013 Auto waypoint execution. Follow-Me Mode \u2013 Optical tracking. Obstacle Avoidance \u2013 LiDAR + ultrasonic fusion. Sport Mode \u2013 Increased throttle ceiling."
+  },
+  {
+    "id": 15,
+    "page": 16,
+    "chapter": "Chapter 4: Flight Modes & Controls",
+    "text": "Manual Mode \u2013 Full control. Stability Mode \u2013 Limits roll/pitch. Mapping Mode \u2013 Auto waypoint execution. Follow-Me Mode \u2013 Optical tracking. Obstacle Avoidance \u2013 LiDAR + ultrasonic fusion. Sport Mode \u2013 Increased throttle ceiling. Manual Mode \u2013 Full control. Stability Mode \u2013 Limits roll/pitch. Mapping Mode \u2013 Auto waypoint execution. Follow-Me Mode \u2013 Optical tracking. Obstacle Avoidance \u2013 LiDAR + ultrasonic fusion. Sport Mode \u2013 Increased throttle ceiling."
+  },
+  {
+    "id": 16,
+    "page": 17,
+    "chapter": "Chapter 5: Troubleshooting & Error Codes",
+    "text": "Chapter 5: Troubleshooting & Error Codes D01 \u2013 IMU Failure \u2192 Recalibrate. D07 \u2013 Magnetic Interference \u2192 Move outdoors. D12 \u2013 Weak GPS \u2192 Ensure clear sky view. D20 \u2013 Vision Obstructed \u2192 Clean sensors. D01 \u2013 IMU Failure \u2192 Recalibrate. D07 \u2013 Magnetic Interference \u2192 Move outdoors. D12 \u2013 Weak GPS \u2192 Ensure clear sky view. D20 \u2013 Vision Obstructed \u2192 Clean sensors."
+  },
+  {
+    "id": 17,
+    "page": 18,
+    "chapter": "Chapter 5: Troubleshooting & Error Codes",
+    "text": "D01 \u2013 IMU Failure \u2192 Recalibrate. D07 \u2013 Magnetic Interference \u2192 Move outdoors. D12 \u2013 Weak GPS \u2192 Ensure clear sky view. D20 \u2013 Vision Obstructed \u2192 Clean sensors. D01 \u2013 IMU Failure \u2192 Recalibrate. D07 \u2013 Magnetic Interference \u2192 Move outdoors. D12 \u2013 Weak GPS \u2192 Ensure clear sky view. D20 \u2013 Vision Obstructed \u2192 Clean sensors."
+  },
+  {
+    "id": 18,
+    "page": 19,
+    "chapter": "Chapter 5: Troubleshooting & Error Codes",
+    "text": "D01 \u2013 IMU Failure \u2192 Recalibrate. D07 \u2013 Magnetic Interference \u2192 Move outdoors. D12 \u2013 Weak GPS \u2192 Ensure clear sky view. D20 \u2013 Vision Obstructed \u2192 Clean sensors. D01 \u2013 IMU Failure \u2192 Recalibrate. D07 \u2013 Magnetic Interference \u2192 Move outdoors. D12 \u2013 Weak GPS \u2192 Ensure clear sky view. D20 \u2013 Vision Obstructed \u2192 Clean sensors."
+  },
+  {
+    "id": 19,
+    "page": 20,
+    "chapter": "Chapter 5: Troubleshooting & Error Codes",
+    "text": "D01 \u2013 IMU Failure \u2192 Recalibrate. D07 \u2013 Magnetic Interference \u2192 Move outdoors. D12 \u2013 Weak GPS \u2192 Ensure clear sky view. D20 \u2013 Vision Obstructed \u2192 Clean sensors. D01 \u2013 IMU Failure \u2192 Recalibrate. D07 \u2013 Magnetic Interference \u2192 Move outdoors. D12 \u2013 Weak GPS \u2192 Ensure clear sky view. D20 \u2013 Vision Obstructed \u2192 Clean sensors."
+  },
+  {
+    "id": 20,
+    "page": 21,
+    "chapter": "Chapter 6: Maintenance & Component Care",
+    "text": "Chapter 6: Maintenance & Component Care \u2022 Clean sensors weekly. \u2022 Replace damaged propellers immediately. \u2022 Lubricate motor bearings every 60 hours. \u2022 Check battery internal resistance monthly. \u2022 Clean sensors weekly. \u2022 Replace damaged propellers immediately. \u2022 Lubricate motor bearings every 60 hours. \u2022 Check battery internal resistance monthly."
+  },
+  {
+    "id": 21,
+    "page": 22,
+    "chapter": "Chapter 6: Maintenance & Component Care",
+    "text": "\u2022 Clean sensors weekly. \u2022 Replace damaged propellers immediately. \u2022 Lubricate motor bearings every 60 hours. \u2022 Check battery internal resistance monthly. \u2022 Clean sensors weekly. \u2022 Replace damaged propellers immediately. \u2022 Lubricate motor bearings every 60 hours. \u2022 Check battery internal resistance monthly."
+  },
+  {
+    "id": 22,
+    "page": 23,
+    "chapter": "Chapter 6: Maintenance & Component Care",
+    "text": "\u2022 Clean sensors weekly. \u2022 Replace damaged propellers immediately. \u2022 Lubricate motor bearings every 60 hours. \u2022 Check battery internal resistance monthly. \u2022 Clean sensors weekly. \u2022 Replace damaged propellers immediately. \u2022 Lubricate motor bearings every 60 hours. \u2022 Check battery internal resistance monthly."
+  },
+  {
+    "id": 23,
+    "page": 24,
+    "chapter": "Chapter 6: Maintenance & Component Care",
+    "text": "\u2022 Clean sensors weekly. \u2022 Replace damaged propellers immediately. \u2022 Lubricate motor bearings every 60 hours. \u2022 Check battery internal resistance monthly. \u2022 Clean sensors weekly. \u2022 Replace damaged propellers immediately. \u2022 Lubricate motor bearings every 60 hours. \u2022 Check battery internal resistance monthly."
+  },
+  {
+    "id": 24,
+    "page": 25,
+    "chapter": "Chapter 7: Technical Specifications",
+    "text": "Chapter 7: Technical Specifications Camera: 64MP HyperVision CMOS Flight Time: 52 minutes Battery: 7200mAh Li-Ion Smart Pack GNSS: GPS/GLONASS/Galileo Sensors: IMU, LiDAR, Ultrasonic Operating Temp: \u221210\u00b0C to +50\u00b0C Camera: 64MP HyperVision CMOS Flight Time: 52 minutes Battery: 7200mAh Li-Ion Smart Pack GNSS: GPS/GLONASS/Galileo Sensors: IMU, LiDAR, Ultrasonic Operating Temp: \u221210\u00b0C to +50\u00b0C"
+  },
+  {
+    "id": 25,
+    "page": 26,
+    "chapter": "Chapter 7: Technical Specifications",
+    "text": "Camera: 64MP HyperVision CMOS Flight Time: 52 minutes Battery: 7200mAh Li-Ion Smart Pack GNSS: GPS/GLONASS/Galileo Sensors: IMU, LiDAR, Ultrasonic Operating Temp: \u221210\u00b0C to +50\u00b0C Camera: 64MP HyperVision CMOS Flight Time: 52 minutes Battery: 7200mAh Li-Ion Smart Pack GNSS: GPS/GLONASS/Galileo Sensors: IMU, LiDAR, Ultrasonic Operating Temp: \u221210\u00b0C to +50\u00b0C"
+  },
+  {
+    "id": 26,
+    "page": 27,
+    "chapter": "Chapter 7: Technical Specifications",
+    "text": "Camera: 64MP HyperVision CMOS Flight Time: 52 minutes Battery: 7200mAh Li-Ion Smart Pack GNSS: GPS/GLONASS/Galileo Sensors: IMU, LiDAR, Ultrasonic Operating Temp: \u221210\u00b0C to +50\u00b0C Camera: 64MP HyperVision CMOS Flight Time: 52 minutes Battery: 7200mAh Li-Ion Smart Pack GNSS: GPS/GLONASS/Galileo Sensors: IMU, LiDAR, Ultrasonic Operating Temp: \u221210\u00b0C to +50\u00b0C"
+  },
+  {
+    "id": 27,
+    "page": 28,
+    "chapter": "Chapter 7: Technical Specifications",
+    "text": "Camera: 64MP HyperVision CMOS Flight Time: 52 minutes Battery: 7200mAh Li-Ion Smart Pack GNSS: GPS/GLONASS/Galileo Sensors: IMU, LiDAR, Ultrasonic Operating Temp: \u221210\u00b0C to +50\u00b0C Camera: 64MP HyperVision CMOS Flight Time: 52 minutes Battery: 7200mAh Li-Ion Smart Pack GNSS: GPS/GLONASS/Galileo Sensors: IMU, LiDAR, Ultrasonic Operating Temp: \u221210\u00b0C to +50\u00b0C"
+  },
+  {
+    "id": 28,
+    "page": 29,
+    "chapter": "Chapter 8: Firmware & Software Updates",
+    "text": "Chapter 8: Firmware & Software Updates 1. Connect to AeroMax Assistant. 2. Download update package. 3. Verify digital signature. 4. Apply update with battery > 40%. 5. Reboot drone and controller. 1. Connect to AeroMax Assistant. 2. Download update package. 3. Verify digital signature. 4. Apply update with battery > 40%. 5. Reboot drone and controller."
+  },
+  {
+    "id": 29,
+    "page": 30,
+    "chapter": "Chapter 8: Firmware & Software Updates",
+    "text": "1. Connect to AeroMax Assistant. 2. Download update package. 3. Verify digital signature. 4. Apply update with battery > 40%. 5. Reboot drone and controller. 1. Connect to AeroMax Assistant. 2. Download update package. 3. Verify digital signature. 4. Apply update with battery > 40%. 5. Reboot drone and controller."
+  },
+  {
+    "id": 30,
+    "page": 31,
+    "chapter": "Chapter 8: Firmware & Software Updates",
+    "text": "1. Connect to AeroMax Assistant. 2. Download update package. 3. Verify digital signature. 4. Apply update with battery > 40%. 5. Reboot drone and controller. 1. Connect to AeroMax Assistant. 2. Download update package. 3. Verify digital signature. 4. Apply update with battery > 40%. 5. Reboot drone and controller."
+  },
+  {
+    "id": 31,
+    "page": 32,
+    "chapter": "Chapter 8: Firmware & Software Updates",
+    "text": "1. Connect to AeroMax Assistant. 2. Download update package. 3. Verify digital signature. 4. Apply update with battery > 40%. 5. Reboot drone and controller. 1. Connect to AeroMax Assistant. 2. Download update package. 3. Verify digital signature. 4. Apply update with battery > 40%. 5. Reboot drone and controller."
+  }
+]

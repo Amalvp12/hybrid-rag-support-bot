@@ -1,0 +1,32 @@
+# Ignore virtual environments
+venv*/
+venv/
+*/venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Logs
+*.log
+
+# Temporary
+*.tmp
+*.bak
+
+# Model downloads
+*.bin
+*.pt
+*.onnx
+
+# Ollama downloaded data (very large)
+~/.ollama/
+
+# Ignore ALL PDFs except the one we need
+data/*
+!data/AeroMax_X9_Pro_Full_Technical_Manual.pdf
+
+# Ignore FAISS model except final index + meta
+models/*
+!models/faiss.index
+!models/meta.json
